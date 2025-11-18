@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outlook HTML 이메일 가이드</title>
+    <style>
+        body {
+            font-family: 'Malgun Gothic', sans-serif;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .guide-box {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2563eb;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #059669;
+            margin-top: 30px;
+        }
+        .step {
+            background: #eff6ff;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 4px solid #2563eb;
+            border-radius: 4px;
+        }
+        .step-title {
+            font-weight: bold;
+            font-size: 18px;
+            color: #1e40af;
+            margin-bottom: 10px;
+        }
+        .warning {
+            background: #fef3c7;
+            padding: 15px;
+            border-left: 4px solid #f59e0b;
+            border-radius: 4px;
+            margin: 15px 0;
+        }
+        code {
+            background: #f3f4f6;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Consolas', monospace;
+        }
+        .button {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin: 10px 0;
+        }
+        img {
+            max-width: 100%;
+            border: 2px solid #e5e7eb;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="guide-box">
+        <h1>📧 Outlook에서 HTML 이메일 작성 가이드</h1>
+
+        <h2>✅ 방법 1: 브라우저에서 복사 → Outlook에 붙여넣기 (추천)</h2>
+
+        <div class="step">
+            <div class="step-title">1단계: HTML 파일을 브라우저로 열기</div>
+            <p>• <code>preview_success_email.html</code> (접수 완료 메일) 또는</p>
+            <p>• <code>preview_incomplete_email.html</code> (서류 미비 메일)</p>
+            <p>파일을 더블클릭하여 <strong>웹 브라우저</strong>(Chrome, Edge 등)로 엽니다.</p>
+        </div>
+
+        <div class="step">
+            <div class="step-title">2단계: 브라우저에서 전체 선택 및 복사</div>
+            <p>• <code>Ctrl + A</code> (전체 선택)</p>
+            <p>• <code>Ctrl + C</code> (복사)</p>
+        </div>
+
+        <div class="step">
+            <div class="step-title">3단계: Outlook 새 메일 작성</div>
+            <p>• Outlook에서 <strong>새 메일</strong> 버튼 클릭</p>
+            <p>• 받는 사람: 학생 이메일 주소 입력</p>
+            <p>• 제목: "[현장실습 공모전] 신청서 접수 완료" 또는 "[현장실습 공모전] 신청서 서류 미비 안내"</p>
+        </div>
+
+        <div class="step">
+            <div class="step-title">4단계: 본문에 HTML 붙여넣기</div>
+            <p>• 본문 영역을 클릭</p>
+            <p>• <code>Ctrl + V</code> (붙여넣기)</p>
+            <p>• 디자인이 그대로 유지되며 붙여넣어집니다!</p>
+        </div>
+
+        <div class="step">
+            <div class="step-title">5단계: 학생 정보 수정</div>
+            <p>HTML에서 다음 정보를 실제 학생 정보로 수정하세요:</p>
+            <p>• <strong>홍길동</strong> → 실제 학생 이름</p>
+            <p>• <strong>문제해결능력부문(Challenge)</strong> → 실제 참여 부문</p>
+            <p>• <strong>2025-11-11 14:30:25</strong> → 실제 접수 일시</p>
+        </div>
+
+        <div class="step">
+            <div class="step-title">6단계: 메일 발송</div>
+            <p>• 내용을 확인한 후 <strong>보내기</strong> 버튼 클릭</p>
+        </div>
+
+        <div class="warning">
+            <strong>⚠️ 주의사항</strong><br>
+            • 학생 이름, 부문, 접수일시를 반드시 수정하세요<br>
+            • 서류 미비 메일의 경우 누락된 서류 목록도 수정하세요<br>
+            • 보내기 전에 미리보기로 확인하세요
+        </div>
+    </div>
+
+    <div class="guide-box">
+        <h2>📝 방법 2: HTML 파일을 직접 Outlook에서 열기</h2>
+
+        <div class="step">
+            <div class="step-title">1단계: HTML 파일 수정</div>
+            <p>• <code>preview_success_email.html</code> 또는 <code>preview_incomplete_email.html</code>을</p>
+            <p>• 메모장이나 VS Code로 열어 학생 정보를 직접 수정</p>
+            <p>• <code>홍길동</code>, <code>문제해결능력부문(Challenge)</code>, <code>2025-11-11 14:30:25</code> 부분을 찾아 수정</p>
+        </div>
+
+        <div class="step">
+            <div class="step-title">2단계: 수정된 HTML 파일 열기</div>
+            <p>• 브라우저로 열어서 내용 확인</p>
+            <p>• <code>Ctrl + A</code>, <code>Ctrl + C</code>로 복사</p>
+        </div>
+
+        <div class="step">
+            <div class="step-title">3단계: Outlook에 붙여넣기</div>
+            <p>• 새 메일 작성 → 본문에 <code>Ctrl + V</code></p>
+        </div>
+    </div>
+
+    <div class="guide-box">
+        <h2>🚀 방법 3: 자동화 스크립트 사용 (가장 편리)</h2>
+
+        <div class="step">
+            <div class="step-title">스크립트로 자동 발송</div>
+            <p>Python 스크립트를 사용하면 학생 이름만 입력하면 자동으로 메일이 발송됩니다.</p>
+            <p>하지만 현재는 자동 발송 기능을 비활성화한 상태입니다.</p>
+        </div>
+    </div>
+
+    <div class="guide-box">
+        <h2>💡 팁</h2>
+
+        <div class="step">
+            <div class="step-title">여러 명에게 동일한 메일 보내기</div>
+            <p><strong>받는 사람(To)</strong>에 여러 이메일 주소를 쉼표로 구분하여 입력:</p>
+            <code>student1@ulsan.ac.kr, student2@ulsan.ac.kr, student3@ulsan.ac.kr</code>
+        </div>
+
+        <div class="step">
+            <div class="step-title">템플릿으로 저장</div>
+            <p>• Outlook 메일 작성 후 <strong>파일 → 다른 이름으로 저장</strong></p>
+            <p>• 파일 형식: <strong>Outlook 서식 파일(*.oft)</strong></p>
+            <p>• 다음에 재사용 가능합니다</p>
+        </div>
+    </div>
+
+    <div class="guide-box" style="background: #dbeafe; border-left: 4px solid #2563eb;">
+        <h2 style="color: #1e40af;">📋 요약</h2>
+        <ol style="font-size: 16px; line-height: 2;">
+            <li><code>preview_success_email.html</code> 파일을 브라우저로 열기</li>
+            <li><code>Ctrl + A</code> (전체 선택) → <code>Ctrl + C</code> (복사)</li>
+            <li>Outlook 새 메일 작성</li>
+            <li>본문에 <code>Ctrl + V</code> (붙여넣기)</li>
+            <li>학생 이름, 부문, 접수일시 수정</li>
+            <li>보내기!</li>
+        </ol>
+    </div>
+</body>
+</html>

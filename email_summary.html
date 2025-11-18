@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이메일 발송 명단</title>
+    <style>
+        body {
+            font-family: 'Malgun Gothic', sans-serif;
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2563eb;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #059669;
+            margin-top: 30px;
+        }
+        .stats {
+            display: flex;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .stat-box {
+            flex: 1;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .stat-box.success {
+            background: #d1fae5;
+            border-left: 4px solid #10b981;
+        }
+        .stat-box.incomplete {
+            background: #fee2e2;
+            border-left: 4px solid #ef4444;
+        }
+        .stat-number {
+            font-size: 36px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .stat-label {
+            font-size: 16px;
+            color: #6b7280;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        th {
+            background-color: #f9fafb;
+            font-weight: 600;
+            color: #374151;
+        }
+        .email {
+            color: #2563eb;
+        }
+        .missing {
+            color: #dc2626;
+            font-size: 14px;
+        }
+        .file-link {
+            color: #059669;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .file-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📧 이메일 발송 명단</h1>
+        <p>생성 시간: 2025-11-14 17:19:17</p>
+
+        <div class="stats">
+            <div class="stat-box success">
+                <div class="stat-label">접수 완료</div>
+                <div class="stat-number">0명</div>
+            </div>
+            <div class="stat-box incomplete">
+                <div class="stat-label">서류 미비</div>
+                <div class="stat-number">0명</div>
+            </div>
+        </div>
+
+        <h2>✅ 접수 완료 명단</h2>
+        <table>
+            <tr>
+                <th>번호</th>
+                <th>이름</th>
+                <th>이메일</th>
+                <th>참여부문</th>
+                <th>접수일시</th>
+                <th>HTML 파일</th>
+            </tr>
+
+        </table>
+
+        <h2>⚠️ 서류 미비 명단</h2>
+        <table>
+            <tr>
+                <th>번호</th>
+                <th>이름</th>
+                <th>이메일</th>
+                <th>참여부문</th>
+                <th>누락 서류</th>
+                <th>HTML 파일</th>
+            </tr>
+
+        </table>
+
+        <hr style="margin: 40px 0; border: none; border-top: 1px solid #e5e7eb;">
+
+        <h2>📋 사용 방법</h2>
+        <ol style="line-height: 2;">
+            <li>위 표에서 <strong>📄 열기</strong> 링크를 클릭하여 HTML 파일을 엽니다.</li>
+            <li>열린 HTML 페이지에서 <code>Ctrl + A</code> (전체 선택) → <code>Ctrl + C</code> (복사)</li>
+            <li>Outlook에서 새 메일 작성 후 본문에 <code>Ctrl + V</code> (붙여넣기)</li>
+            <li>받는 사람에 학생 이메일 주소를 입력</li>
+            <li>제목 입력:
+                <ul>
+                    <li>접수 완료: <code>[현장실습 공모전] 신청서 접수 완료</code></li>
+                    <li>서류 미비: <code>[현장실습 공모전] 신청서 서류 미비 안내</code></li>
+                </ul>
+            </li>
+            <li>보내기!</li>
+        </ol>
+    </div>
+</body>
+</html>

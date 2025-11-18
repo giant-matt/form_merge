@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venvScriptspython.exe check_template.py)",
+      "Bash(dir:*)",
+      "Bash(venvScriptspython.exe debug_excel.py)",
+      "Bash(venv/Scripts/python.exe:*)",
+      "Bash(ls:*)",
+      "Bash(venvScriptsactivate)",
+      "Bash(./venv/Scripts/activate)",
+      "Bash(powershell -Command \"& .\\venv\\Scripts\\Activate.ps1; python --version\")",
+      "Bash(venv\\Scripts\\python.exe:*)",
+      "Bash(python email_templates.py:*)",
+      "Bash(.\\venv\\Scripts\\python.exe:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nfeat: HTML 이메일 자동 응답 시스템 완성\n\n- 저장 경로 변경: D:\\USER\\UOU\\...\\3_신청서접수\n- 공모전 작품 파일 인식 개선 (부문별 파일 형식 검증)\n- HTML 이메일 템플릿 추가 (접수 완료/서류 미비)\n- 메일 자동 발송 기능 통합 (main.py)\n- 보낸편지함 복사본 저장 기능 추가\n- 대용량 첨부파일 링크 감지 기능 추가 (로그 기록)\n\n주요 변경 파일:\n- config.py: BASE_SAVE_PATH 경로 수정\n- file_organizer.py: 작품 파일 분류 로직 개선\n- email_templates.py: HTML 이메일 템플릿 추가\n- email_sender.py: HTML 메일 발송 + 보낸편지함 저장\n- main.py: 자동 응답 메일 발송 통합\n- email_collector.py: 대용량 첨부파일 감지 기능 추가\n\n🤖 Generated with Claude Code\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git commit -m \"$(cat <<''EOF''\nfeat: HTML 이메일 자동 응답 시스템 완성\n\n- 저장 경로 변경: D:\\USER\\UOU\\...\\3_신청서접수\n- 공모전 작품 파일 인식 개선 (부문별 파일 형식 검증)\n- HTML 이메일 템플릿 추가 (접수 완료/서류 미비)\n- 메일 자동 발송 기능 통합 (main.py)\n- 보낸편지함 복사본 저장 기능 추가\n- 대용량 첨부파일 링크 감지 기능 추가 (로그 기록)\n\n주요 변경 파일:\n- config.py: BASE_SAVE_PATH 경로 수정\n- file_organizer.py: 작품 파일 분류 로직 개선\n- email_templates.py: HTML 이메일 템플릿 추가 (NEW)\n- email_sender.py: HTML 메일 발송 + 보낸편지함 저장 (NEW)\n- main.py: 자동 응답 메일 발송 통합\n- email_collector.py: 대용량 첨부파일 감지 기능 추가\n- preview_*.html: 이메일 템플릿 미리보기 (NEW)\n\n🤖 Generated with Claude Code\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(.venvScriptspython.exe send_batch_email.py)",
+      "Bash(python send_batch_email.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

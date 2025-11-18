@@ -1,0 +1,17 @@
+# 파이썬 필수 제외
+__pycache__/
+*.pyc
+
+# 가상환경 및 설정
+venv/
+.env
+.vscode/
+
+# 결과물 및 로그
+output/
+logs/
+*.log
+*.csv
+*.xlsx
+# .gitignore 파일에 추가
+config.py
